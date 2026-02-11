@@ -1,0 +1,17 @@
+.App {
+  min-height: 100vh;
+}
+
+.loading-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: calc(100vh - 60px);
+  background: #f5f7fa;
+}
+
+.loading {
+  font-size: 18px;
+  color: #667eea;
+  font-weight: 500;
+}

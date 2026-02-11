@@ -1,0 +1,33 @@
+/* Admin Layout Container */
+.admin-layout {
+  display: flex;
+  min-height: calc(100vh - 60px);
+}
+
+.admin-layout-content {
+  flex: 1;
+  padding: 20px;
+  background: #f5f7fa;
+  width: 100%;
+  overflow-y: auto;
+}
+
+.admin-layout-content h1 {
+  color: #333;
+  margin-top: 0;
+  margin-bottom: 20px;
+  font-size: 2rem;
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .admin-layout-content {
+    padding: 15px;
+  }
+}
+
+@media (max-width: 576px) {
+  .admin-layout-content {
+    padding: 10px;
+  }
+}
